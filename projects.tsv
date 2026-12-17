@@ -1,0 +1,100 @@
+numero	projeto	licenca	repo
+1	Livraria online	NONE	aaqib605/bookstore-app-mern
+2	App de quiz	NONE	safak/youtube/tree/react-quiz
+3	Portal do aluno	NONE	vijaythapa333/django-student-management-system
+4	Gerador de portfolio	MIT	cobiwave/simplefolio
+5	Clone do Medium	MIT	realworld-apps/realworld
+6	Site de receitas	NONE	machadop1407/MERN-Recipe-App
+7	Controle de gastos	NONE	machadop1407/expense-tracker-firebase-react
+8	Rastreador de treinos	AGPL-3.0	wger-project/wger
+9	App de previsao do tempo	NONE	adrianhajdin/project_weather_app
+10	Agregador de noticias	AGPL-3.0	FreshRSS/FreshRSS
+11	Gerador de memes	MIT	georapbox/meme-generator
+12	Login com OAuth	MIT	sahat/hackathon-starter
+13	Encurtador de links	MIT	thedevs-network/kutt
+14	Clone do Evernote	NONE	portexe/evernote-clone
+15	Gerenciador de snippets	AGPL-3.0	massCodeIO/massCode
+16	Planejador de refeicoes	AGPL-3.0	mealie-recipes/mealie
+17	Cardapio de restaurante	NONE	leoMirandaa/restaurant-menu
+18	Planejador de orcamento	MIT	actualbudget/actual
+19	Plataforma de newsletter	MIT	TryGhost/Ghost
+20	Wiki	AGPL-3.0	Requarks/wiki
+21	Site de documentacao	MIT	meta/docusaurus
+22	Servico por localizacao	NONE	safak/youtube/tree/mern-travel-app
+23	Mapa de dados	MIT	keplergl/kepler.gl
+24	Quiz multiplayer	NONE	ethanbrimhall/kahoot-clone-nodejs
+25	Jogo da velha multiplayer	NONE	machadop1407/Multiplayer-Tic-Tac-Toe-React
+26	App PWA instalavel	MIT	pwa-builder/pwa-starter
+27	Plataforma de cursos online	AGPL-3.0	frappe/lms
+28	Gerenciador de tarefas	MIT	karlhadwen/todoist
+29	Site de vagas	NONE	code100x/job-board
+30	Controle de estoque	NONE	machadop1407/NextJS-inventory-management-app
+31	Clone do Facebook	NONE	adrianhajdin/project_mern_memories
+32	Clone do Instagram	MIT	karlhadwen/instagram
+33	Clone do Twitter	NONE	CleverProgrammers/twitter-clone
+34	Chat em tempo real	NONE	adrianhajdin/project_chat_application
+35	Clone da Udemy	NONE	manjurulhoque/django-udemy-clone
+36	Reserva de hotel	Apache-2.0	SamiurRahmanMukul/Hotel-Room-Booking-System
+37	Reserva de restaurante	NONE	Zeeshu911/MERN_STACK_RESTAURANT_RESERVATION
+38	Venda de ingresso de cinema	MIT	hoc081098/Movie-Ticket-Booking
+39	Agendamento online	MIT	calcom/cal.diy
+40	Delivery de mercado	NONE	codergogoi/Grocery_Online_Shopping_App
+41	App de banco	MIT	adrianhajdin/banking
+42	Painel de criptomoedas	NONE	adrianhajdin/project_cryptoverse
+43	Emissor de faturas	CUSTOM	invoiceninja/invoiceninja
+44	Agendamento de consultas	MIT	HashenUdara/edoc-doctor-appointment-system
+45	Aluguel de carros	MIT	aelassas/bookcars
+46	Planejador de viagens	MIT	adrianhajdin/project_travel_advisor
+47	Portal de imoveis	NONE	safak/full-stack-estate
+48	Aluguel de casas	NONE	adrianhajdin/projects_realestate
+49	Clone do Gmail	NONE	CleverProgrammers/cp-live-gmail-clone
+50	CRM	Apache-2.0	cortezaproject/corteza
+51	Gestao de armazem	Apache-2.0	GreaterWMS/GreaterWMS
+52	Sistema de PDV	CUSTOM	opensourcepos/opensourcepos
+53	Rede de fotos	AGPL-3.0	pixelfed/pixelfed
+54	Painel administrativo	MIT	flatlogic/sing-app-react
+55	Plataforma de analytics	MIT	umami-software/umami
+56	Plataforma de chatbots	MIT	botpress/botpress
+57	Analise de sentimento	BSD	vivekn/sentiment
+58	Clone do Reddit	NONE	puzzlerush/reddit-clone
+59	Clone do Uber Eats	NONE	CleverProgrammers/LIVE-uber-eats-clone-youtube
+60	Gestao de farmacia	NONE	MusheAbdulHakim/Pharmacy-management-system
+61	Carteira de acoes	AGPL-3.0	ghostfolio/ghostfolio
+62	CMS, alternativa ao WordPress	CUSTOM	strapi/strapi
+63	Clone do Postman	MIT	hoppscotch/hoppscotch
+64	Painel de dados	Apache-2.0	apache/superset
+65	Gestao hospitalar	NONE	kishan0725/Hospital-Management-System
+66	Clone da Amazon	NONE	basir/amazona
+67	Marketplace multivendedor	MIT	bagisto/bagisto
+68	Loja de moda com provador virtual	CC-BY-NC-SA-4.0	yisol/IDM-VTON
+69	Clone do LinkedIn	NONE	CleverProgrammers/cp-linkedin-clone
+70	Clone do Discord	GPL-3.0	ericellb/React-Discord-Clone
+71	Clone do WhatsApp	NONE	joel-jaimon/whatsapp-clone
+72	Clone do Slack	NONE	burakorkmez/slack-clone
+73	Clone da Netflix	MIT	karlhadwen/netflix
+74	Clone do YouTube	NONE	adrianhajdin/project_youtube_clone
+75	Clone do Spotify	MIT	JL978/spotify-clone-client
+76	Player de musica	NONE	muhammed/mini-player
+77	Clone do Zoom	NONE	CleverProgrammers/nodejs-zoom-clone
+78	Plataforma de podcast	NONE	adrianhajdin/podcastr
+79	Clone do Airbnb	NONE	dejwid/airbnb-clone
+80	Reserva de passagem aerea	MIT	harismuneer/Flight-Booking-System-JavaServlets_App
+81	Clone do Trello	NONE	machadop1407/trello-clone-fullstack
+82	Clone do Notion	NONE	konstantinruge/notion-clone
+83	Clone do Jira	MIT	oldboyxx/jira_clone
+84	Quadro Kanban	MIT	rcdexta/react-trello
+85	Telemedicina	NONE	opensource-emr/Telemedicine
+86	Clone do Uber	NONE	adrianhajdin/uber
+87	App de corridas	NONE	amitshekhariitbhu/ridesharing-uber-lyft-app
+88	Gestao de alugueis	CUSTOM	microrealestate/microrealestate
+89	Plataforma de jogos	MPL-2.0	Polytoria/polytoria-game
+90	Xadrez online	AGPL-3.0	lichess-org/lila
+91	Marketing por SMS	MIT	dittofeed/dittofeed
+92	Design colaborativo (tipo Figma)	CUSTOM	tldraw/tldraw
+93	Ferramenta de BI	CUSTOM	metabase/metabase
+94	Gerenciador de senhas	CUSTOM	bitwarden/server
+95	Autenticacao em 2 fatores	Apache-2.0	google/google-authenticator
+96	Reconhecimento de imagem	Apache-2.0	tensorflow/tfjs-examples
+97	Sistema de recomendacao	BSD	NicolasHug/Surprise
+98	Otimizador de rotas de entrega	BSD	VROOM-Project/vroom
+99	Painel de DevOps	AGPL-3.0	grafana/grafana
